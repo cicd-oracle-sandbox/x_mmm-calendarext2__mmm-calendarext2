@@ -1,0 +1,4 @@
+upstream: https://github.com/mmm-calendarext2/mmm-calendarext2
+commit: a4c220b9cdeb5d415fedf74f31d3649c6aff6ef2
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
